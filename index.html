@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Мой сайт</title>
+  <meta name="description" content="Локальный редактируемый сайт-стартер" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo editable" data-key="logo" href="#">NovaSite</a>
+
+    <nav class="nav">
+      <a href="#about">О сайте</a>
+      <a href="#services">Услуги</a>
+      <a href="#portfolio">Работы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <button class="theme-toggle" id="themeToggle" type="button">🌙</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow editable" data-key="hero-eyebrow">Локальный сайт, который можно менять</p>
+        <h1 class="editable" data-key="hero-title">Сделай свой сайт за вечер</h1>
+        <p class="hero-text editable" data-key="hero-text">
+          Это стартовый шаблон: меняй текст, цвета, блоки и структуру. Всё работает прямо с твоего компьютера.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button primary" href="#contacts">Связаться</a>
+          <a class="button secondary" href="#portfolio">Посмотреть работы</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <span>⚡</span>
+        <h2 class="editable" data-key="hero-card-title">Без установки</h2>
+        <p class="editable" data-key="hero-card-text">Открой index.html в браузере и редактируй код в любом редакторе.</p>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow editable" data-key="about-eyebrow">О проекте</p>
+        <h2 class="editable" data-key="about-title">Чистая база для твоего сайта</h2>
+      </div>
+
+      <p class="wide-text editable" data-key="about-text">
+        Этот шаблон подходит для портфолио, визитки, мини-магазина, лендинга услуги или личного проекта.
+        В нём есть адаптивная верстка, переключатель темы и простой режим редактирования текста.
+      </p>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-heading">
+        <p class="eyebrow editable" data-key="services-eyebrow">Что внутри</p>
+        <h2 class="editable" data-key="services-title">Готовые блоки</h2>
+      </div>
+
+      <div class="grid cards">
+        <article class="card">
+          <h3 class="editable" data-key="service-1-title">Адаптивность</h3>
+          <p class="editable" data-key="service-1-text">Сайт нормально выглядит на компьютере, планшете и телефоне.</p>
+        </article>
+
+        <article class="card">
+          <h3 class="editable" data-key="service-2-title">Редактирование</h3>
+          <p class="editable" data-key="service-2-text">Нажми кнопку «Редактировать» и меняй текст прямо на странице.</p>
+        </article>
+
+        <article class="card">
+          <h3 class="editable" data-key="service-3-title">Простой код</h3>
+          <p class="editable" data-key="service-3-text">HTML, CSS и JavaScript разделены по файлам — удобно расширять.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="portfolio">
+      <div class="section-heading">
+        <p class="eyebrow editable" data-key="portfolio-eyebrow">Портфолио</p>
+        <h2 class="editable" data-key="portfolio-title">Примеры работ</h2>
+      </div>
+
+      <div class="grid portfolio">
+        <article class="work-item">
+          <div class="work-image">01</div>
+          <h3 class="editable" data-key="work-1-title">Лендинг</h3>
+          <p class="editable" data-key="work-1-text">Короткая продающая страница для услуги или продукта.</p>
+        </article>
+
+        <article class="work-item">
+          <div class="work-image">02</div>
+          <h3 class="editable" data-key="work-2-title">Портфолио</h3>
+          <p class="editable" data-key="work-2-text">Страница о себе, навыках и проектах.</p>
+        </article>
+
+        <article class="work-item">
+          <div class="work-image">03</div>
+          <h3 class="editable" data-key="work-3-title">Мини-магазин</h3>
+          <p class="editable" data-key="work-3-text">Каталог товаров без сложной backend-системы.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contacts">
+      <div>
+        <p class="eyebrow editable" data-key="contact-eyebrow">Контакты</p>
+        <h2 class="editable" data-key="contact-title">Напиши сюда свои данные</h2>
+        <p class="editable" data-key="contact-text">
+          Email: hello@example.com<br />
+          Telegram: @username<br />
+          Город: Stockholm
+        </p>
+      </div>
+
+      <form class="contact-form" onsubmit="return false;">
+        <label>
+          Имя
+          <input type="text" placeholder="Ваше имя" />
+        </label>
+
+        <label>
+          Сообщение
+          <textarea placeholder="Ваше сообщение"></textarea>
+        </label>
+
+        <button class="button primary" type="submit">Отправить демо</button>
+        <small>Форма демонстрационная. Для реальной отправки нужен сервер или сервис форм.</small>
+      </form>
+    </section>
+  </main>
+
+  <div class="editor-panel">
+    <button id="editToggle" class="button primary" type="button">✏️ Редактировать</button>
+    <button id="resetContent" class="button secondary" type="button">Сбросить текст</button>
+  </div>
+
+  <footer class="footer">
+    <p class="editable" data-key="footer-text">© 2026 NovaSite. Сделано локально.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
